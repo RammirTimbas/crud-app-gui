@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html class="no-js">
+	<head>
+		<meta charset="utf-8">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<title>MJ's Meatshop Website</title>
+		<meta name="description" content="">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<!-- CSS
+        ================================================ -->
+        <!-- Owl Carousel -->
+		<link rel="stylesheet" href="css/owl.carousel.css">
+        <!-- bootstrap.min css -->
+		<link rel="stylesheet" href="css/bootstrap.min.css">
+        <!-- Font-awesome.min css -->
+		<link rel="stylesheet" href="css/font-awesome.min.css">
+        <!-- Main Stylesheet -->
+        <link rel="stylesheet" href="css/animate.min.css">
+
+		<link rel="stylesheet" href="css/main.css">
+        <!-- Responsive Stylesheet -->
+		<link rel="stylesheet" href="css/responsive.css">
+
+        <link rel="stylesheet" href="css/overlay.css">
+
+		<!-- Js -->
+    <script src="js/vendor/modernizr-2.6.2.min.js"></script>
+    <!-- <script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script> -->
+    <script>window.jQuery || document.write('<script src="js/vendor/jquery-1.10.2.min.js"><\/script>')</script>
+    <script src="js/jquery.nav.js"></script>
+    <script src="js/jquery.sticky.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/plugins.js"></script>
+    <script src="js/wow.min.js"></script>
+    <script src="js/main.js"></script>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.all.min.js"></script>
+
+    <script src="js/functions.js"></script>
+    <script src="js/cart.js"></script>
+	</head>
+	<body>
+
+        <div class="placeholder1" id="container">
+	<!--
+	header-img start 
+	============================== -->
+    <section id="hero-area">
+      <img class="img-responsive" src="images/cover.jpg" alt="" style="width: 100%; height: 420px;">
+
+    </section>
+	<!--
+    Header start 
+	============================== -->
+	<nav id="navigation">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="block">
+                        <nav class="navbar navbar-default">
+                          <div class="container-fluid">
+                            <div class="navbar-header">
+                              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                                <span class="sr-only">Toggle navigation</span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                                <span class="icon-bar"></span>
+                              </button>
+                                  <a class="navbar-brand" href="#">
+                                    <img src="images/logo.png" alt="Logo" style="height:50px;">
+                                  </a>
+
+                            </div>
+
+                            <!-- Collect the nav links, forms, and other content for toggling -->
+                            <div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
+                              <ul class="nav navbar-nav navbar-right" id="top-nav">
+                                <li><a href="#hero-area" onclick="scrollToSection('hero-area')">Home</a></li>
+                                <li><a href="#about-us" onclick="scrollToSection('about-us')">about us</a></li>
+                                <li><a href="#blog" onclick="scrollToSection('blog')">Products</a></li>
+                                <li><a href="#price" onclick="scrollToSection('price')">Prices</a></li>
+                                <li><a href="#subscribe" onclick="scrollToSection('subscribe')">Cart</a></li>
+                                <li><a href="#contact-us" onclick="scrollToSection('contact-us')">contact</a></li>
+                                <li><a href="" onclick="showLoginForm(), scrollToSection('blog')">Dev Mode</a></li>
+                              </ul>
+                            </div><!-- /.navbar-collapse -->
+                          </div><!-- /.container-fluid -->
+                        </nav>
+                    </div>
+                </div><!-- .col-md-12 close -->
+            </div><!-- .row close -->
+        </div><!-- .container close -->
+	</nav><!-- header close -->
+    <!--
+    Slider start
+    ============================== -->
+    <section id="slider">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="block wow fadeInUp" data-wow-duration="500ms" data-wow-delay="300ms">
+                        <div class="title">
+                            <h3>Featured <span>Products</span></h3>
+                        </div>
+                        <div id="owl-example" class="owl-carousel">
+                            <div>
+                                <img class="img-responsive" src="images/slider/prod6.jpg" alt="">
+                            </div>
+                            <div>
+                                <img class="img-responsive" src="images/slider/prod7.jpg" alt="">
+                            </div>
+                            <div>
+                                <img class="img-responsive" src="images/slider/prod8.jpg" alt="">
+                            </div>
+                            <div>
+                                <img class="img-responsive" src="images/slider/prod9.jpg" alt="">
+                            </div>
+                            <div>
+                                <img class="img-responsive" src="images/slider/prod1.jpg" alt="">
+                            </div>
+                            <div>
+                                <img class="img-responsive" src="images/slider/prod11.jpg" alt="">
+                            </div>
+                            <div>
+                                <img class="img-responsive" src="images/slider/prod3.jpg" alt="">
+                            </div>
+                            <div>
+                                <img class="img-responsive" src="images/slider/prod5.jpg" alt="">
+                            </div>
+                        
+                        </div>
+                    </div>
+                </div><!-- .col-md-12 close -->
+            </div><!-- .row close -->
+        </div><!-- .container close -->
+    </section><!-- slider close -->
+    
+    <!--
+    about-us start
+    ============================== -->
+    <section id="about-us">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="block">
+                        <img class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="400ms" src="images/about-us.png" style="width: 200px; height: 200px;">
+                        <h1 class="heading wow fadeInUp" data-wow-duration="400ms" data-wow-delay="500ms" >MJ'S <span>Meatshop</span>
+                        </h1>
+                        <p class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="600ms">Mj's Meatshop is a well-established meat supplier with a strong reputation for delivering quality meat products to its customers. This website promotes and showcases the shop's products and services to a broader audience. The goal is to increase brand awareness, attract new customers, and provide a convenient platform for existing customers to browse meat products.</p>
+
+                        <div id="mapContainer" style="width: 100%;"></div>
+
+                        <br>
+                        <br>
+                        <br>
+
+                        <a id="showMapButton" class="bn39"><span class="bn39span" onclick="showMap()">View Map</span></a>
+
+                    </div>
+                </div><!-- .col-md-12 close -->
+            </div><!-- .row close -->
+        </div><!-- .containe close -->
+    </section><!-- #call-to-action close -->
+    <!--
+    blog start
+    ============================ -->
+    <section id="blog">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="block">
+                        <h1 class="heading">View our <span>Products</span></h1>
+                        <ul>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="300ms">
+                                <div class="blog-img">
+                                    <img src="images/products/taba.png" alt="Taba"  onclick="handleClick('Taba')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Taba', 120)">
+                                    <h3>Taba</h3>
+                                    <p>Derived from pig fat, Taba ng Baboy adds rich flavor and moisture to various dishes.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="400ms">
+                                <div class="blog-img">
+                                    <img src="images/products/balat1.jpg" alt="Balat"  onclick="handleClick('Balat')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Balat', 100)">
+                                    <h3 style="height: 73px;">Balat</h3>
+                                    <p>Balat, or pork skin, is a versatile ingredient that can be crisped up to make chicharrón.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="500ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Baga', 100)">
+                                    <h3>Baga</h3>
+                                    <p>Baga, or pork lungs, is a unique meat product that can be incorporated into sautéed dishes or soups. </p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/baga1.jpg" alt="Baga"  onclick="handleClick('Baga')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="600ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Adobo Cut', 230)">
+                                    <h3>Adobo Cut</h3>
+                                    <p>Adobo Cut refers to pork pieces specifically prepared for the traditional Filipino dish, Adobo.</p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/adobo1.jpg" alt="Adobo Cut"  onclick="handleClick('Adobo Cut')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="700ms">
+                                <div class="blog-img">
+                                    <img src="images/products/liempo1.jpg" alt="Liempo"  onclick="handleClick('Liempo')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Liempo', 250)">
+                                    <h3>Liempo</h3>
+                                    <p>Liempo, or pork belly, is a popular cut known for its succulent and fatty layers.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                <div class="blog-img">
+                                    <img src="images/products/pc1.jpg" alt="Porkchop"  onclick="handleClick('Porkchop')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Porkchop', 240)">
+                                    <h3>Porkchop</h3>
+                                    <p> A classic favorite, Porkchop offers a juicy and flavorful experience.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="500ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Pata', 200)">
+                                    <h3>Pata</h3>
+                                    <p>Pata, or pork hock, is a meaty and gelatinous cut often used in hearty stews and soups. </p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/pata1.jpg" alt="Pata"  onclick="handleClick('Pata')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="500ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Spare Ribs', 200)">
+                                    <h3>Spare Ribs</h3>
+                                    <p>Spare Ribs are meaty cuts from the lower portion of the pig's ribs. Ideal for grilling or slow cooking, they boast a balance of meat and fat.</p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/ribs1.jpg" alt="Spare Ribs"  onclick="handleClick('Spare Ribs')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                <div class="blog-img">
+                                    <img src="images/products/bb1.jpg" alt="Buto-Buto"  onclick="handleClick('Buto-Buto')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Buto-Buto', 180)">
+                                    <h3>Buto-Buto</h3>
+                                    <p>Buto-Buto, or bone marrow, adds a rich and savory dimension to soups and stews. </p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                <div class="blog-img">
+                                    <img src="images/products/atay1.jpg" alt="Atay"  onclick="handleClick('Atay')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Atay', 200)">
+                                    <h3>Atay</h3>
+                                    <p>Atay, or pork liver, is a nutrient-rich organ meat commonly used in Filipino dishes such as liver adobo or dinuguan.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="500ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Giniling', 250)">
+                                    <h3>Giniling</h3>
+                                    <p> Giniling, or ground pork, is a versatile ingredient used in various Filipino dishes.</p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/giniling1.jpg" alt="Giniling"  onclick="handleClick('Giniling')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="500ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Laman', 250)">
+                                    <h3>Laman</h3>
+                                    <p>Laman refers to the lean meat portion of pork. It serves as the main ingredient in many dishes.</p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/laman1.jpg" alt="Laman"  onclick="handleClick('Laman')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                <div class="blog-img">
+                                    <img src="images/products/buntot1.jpg" alt="Buntot"  onclick="handleClick('Buntot')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Buntot', 180)">
+                                    <h3>Buntot</h3>
+                                    <p>Buntot, or pork tail, is a unique cut often used in soups and stews.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                <div class="blog-img">
+                                    <img src="images/products/mascara1.jpg" alt="Mascara"  onclick="handleClick('Mascara')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Mascara', 170)">
+                                    <h3>Mascara</h3>
+                                    <p>Mascara, or pork face, includes various cuts like cheeks and snout.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="500ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Kalinawan', 90)">
+                                    <h3>Kalinawan</h3>
+                                    <p>Kalinawan, or pork cheek, is a tender and flavorful cut that works well in slow-cooked dishes.</p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/kalinawan1.jpg" alt="Kalinawan"  onclick="handleClick('Kalinawan')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="500ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Bituka', 50)">
+                                    <h3>Bituka</h3>
+                                    <p> Bituka, or pork intestines, is a delicacy often grilled or used in stews.</p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/bituka1.jpg" alt="Bituka"  onclick="handleClick('Bituka')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                <div class="blog-img">
+                                    <img src="images/products/ulo1.jpg" alt="Ulo"  onclick="handleClick('Ulo')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Ulo', 30)">
+                                    <h3>Ulo</h3>
+                                    <p> Ulo, or pork head, includes various cuts like ears and snout.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                <div class="blog-img">
+                                    <img src="images/products/isaw1.jpg" alt="Isaw"  onclick="handleClick('Isaw')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Isaw', 85)">
+                                    <h3>Isaw</h3>
+                                    <p>Isaw, or skewered pork intestines, is a popular street food in the Philippines.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="500ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Paa', 90)">
+                                    <h3>Paa</h3>
+                                    <p>Paa, or chicken feet, is a collagen-rich cut often used to add thickness to broths and stews.</p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/paa1.jpg" alt="Paa"  onclick="handleClick('Paa')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInLeft" data-wow-duration="300ms" data-wow-delay="500ms">
+                                <div class="content-left">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Isaw Laga', 95)">
+                                    <h3>Laga</h3>
+                                    <p>Laga, or pork hock, is a meaty and flavorful cut commonly used in Filipino soups and stews.</p>
+                                </div>
+                                <div class="blog-img-2">
+                                    <img src="images/products/laga1.jpg" alt="Laga"  onclick="handleClick('Laga')">
+                                </div>
+                            </li>
+                            <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                <div class="blog-img">
+                                    <img src="images/products/dugo1.jpg" alt="Dugo"  onclick="handleClick('Dugo')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Dugo', 55)">
+                                    <h3>Dugo</h3>
+                                    <p>Dugo, or pork blood, is a key ingredient in dishes like dinuguan. It adds a unique richness and depth to the flavor profile.</p>
+                                </div>
+                            </li>
+                            <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                <div class="blog-img">
+                                    <img src="images/products/long1.jpg" alt="longganisa"  onclick="handleClick('Longganisa')">
+                                </div>
+                                <div class="content-right">
+                                    <img class="overlay-image" src="images/slider/icons/cart.png" alt="Overlay Image" onclick="addToCart('Longganisa', 65)">
+                                    <h3>Longganisa</h3>
+                                    <p>Longganisa is a Filipino sausage known for its sweet and savory flavor.</p> 
+                                </div>
+                            </li>
+                            
+
+                        </ul>
+                        <a class="btn btn-default btn-more-info wow bounceIn" data-wow-duration="500ms" data-wow-delay="1200ms" role="button" onclick="scrollToSection('subscribe')">Checkout</a>
+                    </div>
+                </div><!-- .col-md-12 close -->
+            </div><!-- .row close -->
+        </div><!-- .containe close -->
+    </section><!-- #blog close -->
+    <!--
+    price start
+    ============================ -->
+    <section id="price">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="block">
+                        <h1 class="heading wow fadeInUp" data-wow-duration="300ms" data-wow-delay="300ms">PRODUCT <span>PRICES</span></h1>
+                        <p class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="400ms">
+                            Mj's Meatshop stands out in the market by prioritizing affordability without compromising on the quality of their products. Through strategic sourcing and efficient supply chain management, they are able to offer customers high-quality meat at prices that are notably more reasonable than many competitors. By establishing direct relationships with local farmers and producers, Mj's Meatshop minimizes intermediary costs, allowing them to pass on the savings to their valued customers.  </p>
+                        <div class="pricing-list">
+                            <div class="title">
+                                <h3>List <span>of Prices</span></h3>
+                            </div>
+                            <ul>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="300ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Taba</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱120</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="400ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Balat</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱100</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="500ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Baga</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱100</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="600ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Adobo Cut</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱230</span>
+                                        </div>
+                                    </div>
+                               </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="700ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Liempo</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱250</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Porkchop</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱240</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Pata</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱200</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Spare Ribs</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱200</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Buto-Buto</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱240</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Atay</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱200</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Giniling</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱250</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Laman</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱250</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Buntot</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱180</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Mascara</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱170</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Kalinawan</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱90</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Bituka</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱50</span>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Ulo</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱30</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Isaw</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱85</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Paa</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱90</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Laga</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱95</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Dugo</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱55</span>
+                                        </div>
+                                    </div>
+                                </li>
+                                <li class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="800ms">
+                                    <div class="item">
+                                        <div class="item-title">
+                                            <h2>Longganisa</h2>
+                                            <div class="border-bottom"></div>
+                                            <span>₱65</span>
+                                        </div>
+                                    </div>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div><!-- .col-md-12 close -->
+            </div><!-- .row close -->
+        </div><!-- .containe close -->
+    </section><!-- #price close -->
+    <!--
+    subscribe start
+    ============================ -->
+    <section id="subscribe">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="block">
+                        <h1 class=" heading wow fadeInUp" data-wow-duration="300ms" data-wow-delay="300ms"><span>CHECKOUT</span> NOW!</h1>
+                        <p class="wow fadeInUp" data-wow-duration="300ms" data-wow-delay="400ms">Product items added to cart will be totalled and a receipt will be generated.</p>
+
+                        <a class="bn39"><span class="bn39span" onclick="openCart()">View Cart</span></a>
+                        
+                    </div>
+                </div><!-- .col-md-12 close -->
+            </div><!-- .row close -->
+        </div><!-- .containe close -->
+    </section><!-- #subscribe close -->
+    <!--
+    CONTACT US  start
+    ============================= -->
+    <section id="contact-us">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="block">
+                        <h1 class="heading wow fadeInUp" data-wow-duration="500ms" data-wow-delay="300ms">CUSTOMER <span>INFORMATION</span></h1>
+                        <h3 class="title wow fadeInLeft" data-wow-duration="500ms" data-wow-delay="300ms">Enter your <span>information</span> </h3>
+                        <form id="contactForm">
+                            <div class="form-group wow fadeInDown" data-wow-duration="500ms" data-wow-delay="600ms">
+                                <input type="email" class="form-control" id="exampleInputEmail1" placeholder="Write your full name here...">
+                            </div>
+                            <div class="form-group wow fadeInDown" data-wow-duration="500ms" data-wow-delay="800ms">
+                                <input id="emailAddress" type="text" class="form-control" placeholder="Write your contact information here...">
+                            </div>
+                            <div class="form-group wow fadeInDown" data-wow-duration="500ms" data-wow-delay="1000ms">
+                                <textarea id="userMessage" class="form-control" rows="3" placeholder="Write your feedback..."></textarea>
+                            </div>
+                        </form>
+                        <a class="btn btn-default wow bounceIn" data-wow-duration="500ms" data-wow-delay="1300ms"  role="button" onclick="saveFormDataToLocalStorage()">submit</a>
+                    </div>
+                </div><!-- .col-md-12 close -->
+            </div><!-- .row close -->
+        </div><!-- .container close -->
+    </section><!-- #contact-us close -->
+    <!--
+    footer  start
+    ============================= -->
+    <section id="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="block wow fadeInLeft"  data-wow-delay="200ms">
+                        <h3>CONTACT <span>INFO</span></h3>
+                        <div class="info">
+                            <ul>
+                                <li>
+                                  <h4><i class="fa fa-phone"></i>Mobile</h4>
+                                  <p>+63 9983 695 668</p>
+                                    
+                                </li>
+                                <li>
+                                  <h4><i class="fa fa-map-marker"></i>Address</h4>
+                                  <p>Poblacion 2, Purok Yakal, Basud, Camarines Norte, Philippines</p>
+                                </li>
+                                <li>
+                                  <h4><i class="fa fa-envelope"></i>E mail</h4>
+                                  <p>johnpaul@gmail.com</p>
+                                  
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- .col-md-4 close -->
+                <div class="col-md-4">
+                    <div class="block wow fadeInLeft"  data-wow-delay="700ms">
+                        
+                    </div>
+                </div>
+                <!-- .col-md-4 close -->
+                <div class="col-md-4">
+                    <div class="block wow fadeInLeft"  data-wow-delay="1100ms">
+                        <div class="gallary">
+                            <h3>SPECIAL <span>THANKS</span> TO</h3>
+                            <ul>
+                                <li>
+                                    <img src="images/placeholder.png" alt="" style="width: 50px; height: 50px;"></a>
+                                </li>
+                                <li>
+                                    <img src="images/placeholder.png" alt="" style="width: 50px; height: 50px;"></a>
+                                </li>
+                                <li>
+                                    <img src="images/placeholder.png" alt="" style="width: 50px; height: 50px;"></a>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="social-media-link">
+                            <h3>Follow <span>US</span></h3>
+                            <ul>
+                                <li>
+                                    <a href="https://web.facebook.com/profile.php?id=61554003852042&mibextid=2JQ9oc&_rdc=1&_rdr">
+                                        <i class="fa fa-facebook"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <!-- .col-md-4 close -->
+            </div><!-- .row close -->
+        </div><!-- .containe close -->
+    </section><!-- #footer close -->
+    <!--
+    footer-bottom  start
+    ============================= -->
+    <footer id="footer-bottom">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 col-sm-12">
+                    <div class="block">
+                        <p>Designed and Developed By Rammir, Marck, John Paul 2023</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+
+<div id="addProductOverlay" class="overlay">
+    <div class="overlay-content">
+        <span class="close" onclick="closeAddForm()">&times;</span>
+        <h2><center>Add Product</center></h2>
+        <br>
+        <form id="addProductForm">
+            <div class="form-row">
+                <label for="productName">Product Name:</label>
+                <input type="text" id="productName" name="productName" required>
+            </div>
+
+            <div class="form-row">
+                <label for="productDisc">Product Description:</label>
+                <input type="text" id="productDisc" name="productDisc" required>
+            </div>
+
+            <div class="form-row">
+                <label for="productPrice">Price:</label>
+                <input type="number" id="productPrice" name="productPrice" required>
+            </div>
+
+            <div class="form-row">
+                <label for="productImage">Product Image:</label>
+                <input type="file" id="productImage" name="productImage" accept="image/*" required>
+            </div>
+
+            <button type="button" onclick="addNewProduct()" style="width: 100%;">Add Product</button>
+        </form>
+    </div>
+</div>
+
+<div id="imageOverlay" class="image-overlay">
+    <div class="scrollable-images">
+        <img src="path/to/image1.jpg" alt="Image 1">
+    </div>
+    <span class="close-overlay" onclick="closeOverlay()">×</span>
+</div>
+
+<div id="loginFormOverlay" class="overlay">
+    <div class="overlay-content">
+        <span class="close" onclick="closeLoginForm()">&times;</span>
+        <h2><center>Login Form</center></h2>
+        <br>
+        <form id="loginForm">
+            <div class="form-row">
+                <label for="username">Username:</label>
+                <input type="text" id="username" name="username" required placeholder="admin">
+            </div>
+
+            <div class="form-row">
+                <label for="password">Password:</label>
+                <input type="password" id="password" name="password" required placeholder="admin">
+            </div>
+
+            <button type="button" onclick="submitLoginForm()" style="width: 100%;">Login</button>
+        </form>
+    </div>
+</div>
+
+
+<div class="overlay" onclick="closeCart()"></div>
+
+<div id="cartSidebar" class="sidebar">
+    
+    <a href="javascript:void(0)" class="closebtn" onclick="closeCart()">&times;</a>
+    <center><h2><b>Shopping Cart</b></h2></center>
+    <br>
+    <br>
+    <ul id="cartContent" class="center"></ul>
+    <br>
+    <br>
+    <br>
+    <br>
+    <br>
+    <div id="totalPrice" class="center">Total: $0.00</div>
+    <br>
+    <button id="checkout-btn" class="checkout-btn" onclick="checkout()">Checkout</button>     
+</div>
+
+	</body>
+</html>
